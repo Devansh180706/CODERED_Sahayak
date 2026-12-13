@@ -2,7 +2,7 @@
 
 A voice front desk for hospital visits. Patients speak in English, Hindi or Hinglish to hold a place in the queue, book appointments and raise urgent needs. Hospital staff see it all on their own screen.
 
-Built by team CODERED for a hackathon. This is a prototype: do not enter real patient data.
+Built by team QuadNova for a hackathon. This is a prototype: do not enter real patient data.
 
 ## Features
 
