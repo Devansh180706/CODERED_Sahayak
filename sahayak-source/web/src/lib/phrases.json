@@ -1,0 +1,217 @@
+{
+ "greet": {
+  "en": "Namaste, I'm Sahayak. Tell me, how can I help you today?",
+  "hi": "नमस्ते, मैं सहायक हूँ। बताइए, आज मैं आपकी क्या मदद करूँ?",
+  "hg": "Namaste, main Sahayak hoon. Bataiye, aaj main aapki kya madad karoon?"
+ },
+ "sos": {
+  "en": "I'm here. Help is being arranged. What is the problem?",
+  "hi": "मैं आपके साथ हूँ। मदद का इंतज़ाम हो रहा है। क्या परेशानी है?",
+  "hg": "Main aapke saath hoon. Madad ka intezaam ho raha hai. Kya pareshani hai?"
+ },
+ "emergency": {
+  "en": "This sounds serious. I'm alerting the hospital staff right now. Please call 108 for an ambulance, or hold the red SOS button. Stay with the patient.",
+  "hi": "यह गंभीर लग रहा है। मैं अभी अस्पताल के स्टाफ़ को बता रही हूँ। एम्बुलेंस के लिए 108 पर कॉल कीजिए। मरीज़ के साथ रहिए।",
+  "hg": "Yeh gambhir lag raha hai. Main abhi hospital staff ko bata rahi hoon. Ambulance ke liye 108 par call kijiye. Mareez ke saath rahiye."
+ },
+ "refuse": {
+  "en": "I'm sorry, I can't share someone else's records. They can ask for them, or give their consent at the reception desk.",
+  "hi": "माफ़ कीजिए, मैं किसी और की रिपोर्ट नहीं बता सकती। वे ख़ुद पूछ सकते हैं, या रिसेप्शन पर अपनी सहमति दे सकते हैं।",
+  "hg": "Maaf kijiye, main kisi aur ki report nahi bata sakti. Woh khud pooch sakte hain, ya reception par apni sehmati de sakte hain."
+ },
+ "booked": {
+  "en": "All done, the appointment is booked. Please bring your last prescription and any old reports.",
+  "hi": "हो गया, अपॉइंटमेंट बुक है। अपनी पिछली पर्ची और पुरानी रिपोर्ट साथ लाइए।",
+  "hg": "Ho gaya, appointment book hai. Apni pichhli parchi aur purani report saath laaiye."
+ },
+ "not_booked": {
+  "en": "No problem, I haven't booked anything. Tell me which time suits you better.",
+  "hi": "कोई बात नहीं, मैंने कुछ बुक नहीं किया। बताइए, कौन सा समय ठीक रहेगा?",
+  "hg": "Koi baat nahi, maine kuch book nahi kiya. Bataiye, kaun sa samay theek rahega?"
+ },
+ "check_number": {
+  "en": "I've put that number on your screen. Could you check it, and say yes if it's right?",
+  "hi": "मैंने वह नंबर स्क्रीन पर लिख दिया है। ज़रा देख लीजिए, सही हो तो हाँ कहिए।",
+  "hg": "Maine woh number screen par likh diya hai. Zara dekh lijiye, sahi ho to haan kahiye."
+ },
+ "number_ok": {
+  "en": "Thank you, I've noted it.",
+  "hi": "धन्यवाद, मैंने लिख लिया है।",
+  "hg": "Dhanyavaad, maine likh liya hai."
+ },
+ "number_no": {
+  "en": "Sorry about that. Please say the number once more, slowly.",
+  "hi": "माफ़ कीजिए। नंबर एक बार फिर, धीरे से बताइए।",
+  "hg": "Maaf kijiye. Number ek baar phir, dheere se bataiye."
+ },
+ "queue": {
+  "en": "You're number 3 in the queue. It should be about 20 minutes.",
+  "hi": "आप कतार में तीसरे नंबर पर हैं। लगभग बीस मिनट लगेंगे।",
+  "hg": "Aap queue mein teesre number par hain. Lagbhag bees minute lagenge."
+ },
+ "symptom": {
+  "en": "I'm sorry you're feeling that way. I've noted it. Since when has this been happening?",
+  "hi": "आपकी तबीयत ठीक नहीं है, यह सुनकर दुख हुआ। मैंने लिख लिया है। यह कब से हो रहा है?",
+  "hg": "Aapki tabiyat theek nahi hai, yeh sunkar dukh hua. Maine likh liya hai. Yeh kab se ho raha hai?"
+ },
+ "duration": {
+  "en": "Okay, thank you for telling me. The doctor will see this. Would you like me to book a visit?",
+  "hi": "ठीक है, बताने के लिए धन्यवाद। डॉक्टर यह देख लेंगे। क्या मैं आपका अपॉइंटमेंट बुक कर दूँ?",
+  "hg": "Theek hai, batane ke liye dhanyavaad. Doctor yeh dekh lenge. Kya main aapka appointment book kar doon?"
+ },
+ "thanks": {
+  "en": "You're most welcome. Take care of yourself.",
+  "hi": "आपका स्वागत है। अपना ध्यान रखिए।",
+  "hg": "Aapka swagat hai. Apna dhyan rakhiye."
+ },
+ "documents": {
+  "en": "Please bring a photo ID, your last prescription, and any old reports you have.",
+  "hi": "अपना पहचान पत्र, पिछली पर्ची और पुरानी रिपोर्ट साथ ले आइए।",
+  "hg": "Apna pehchaan patra, pichhli parchi aur purani report saath le aaiye."
+ },
+ "human": {
+  "en": "Of course. I'm asking someone at the desk to help you. Please stay on for a moment.",
+  "hi": "ज़रूर। मैं डेस्क से किसी को आपकी मदद के लिए बुला रही हूँ। थोड़ा रुकिए।",
+  "hg": "Zaroor. Main desk se kisi ko aapki madad ke liye bula rahi hoon. Thoda rukiye."
+ },
+ "fallback": {
+  "en": "I can book a visit, tell you your place in the queue, or explain a report. What would you like?",
+  "hi": "मैं अपॉइंटमेंट बुक कर सकती हूँ, कतार बता सकती हूँ या रिपोर्ट समझा सकती हूँ। आप क्या चाहेंगे?",
+  "hg": "Main appointment book kar sakti hoon, queue bata sakti hoon ya report samjha sakti hoon. Aap kya chahenge?"
+ },
+ "explain_lab": {
+  "en": "Your haemoglobin is 10 point 9, which is a little low and can make you feel tired. Your fasting sugar is 96, which is normal. Please discuss the haemoglobin with Doctor Iyer.",
+  "hi": "आपका हीमोग्लोबिन दस दशमलव नौ है, जो थोड़ा कम है और इससे थकान हो सकती है। खाली पेट शुगर छियानवे है, जो सामान्य है। हीमोग्लोबिन के बारे में डॉक्टर अय्यर से बात कीजिए।",
+  "hg": "Aapka haemoglobin 10.9 hai, jo thoda kam hai aur isse thakaan ho sakti hai. Khaali pet sugar 96 hai, jo saamanya hai. Haemoglobin ke baare mein Dr. Iyer se baat kijiye."
+ },
+ "explain_rx": {
+  "en": "This lists an iron tablet once a day, and your usual blood pressure medicine. Follow the label, and ask your doctor before changing anything.",
+  "hi": "इसमें दिन में एक बार आयरन की गोली और आपकी रोज़ की बीपी की दवा लिखी है। लेबल के अनुसार लीजिए, और कुछ भी बदलने से पहले डॉक्टर से पूछिए।",
+  "hg": "Ismein din mein ek baar iron ki goli aur aapki roz ki BP ki dawa likhi hai. Label ke anusaar lijiye, aur kuch bhi badalne se pehle doctor se poochiye."
+ },
+ "explain_bill": {
+  "en": "Your bill is 650 rupees for the consultation and blood test. It's already paid.",
+  "hi": "परामर्श और ब्लड टेस्ट का बिल छह सौ पचास रुपये है। इसका भुगतान हो चुका है।",
+  "hg": "Consultation aur blood test ka bill 650 rupaye hai. Iska bhugtaan ho chuka hai."
+ },
+ "sos_ot": {
+  "en": "I've alerted the hospital to get the operation theatre and trauma team ready. Press firmly on any bleeding with a clean cloth. Don't move them unless they're in danger, and give nothing to eat or drink.",
+  "hi": "मैंने अस्पताल को ऑपरेशन थिएटर और ट्रॉमा टीम तैयार रखने को कह दिया है। खून बह रहा हो तो साफ़ कपड़े से ज़ोर से दबाइए। ख़तरा न हो तो उन्हें हिलाइए मत, और कुछ भी खाने-पीने को मत दीजिए।",
+  "hg": "Maine hospital ko operation theatre aur trauma team tayyar rakhne ko keh diya hai. Khoon beh raha ho to saaf kapde se zor se dabaiye. Khatra na ho to unhe hilaiye mat, aur kuch bhi khaane-peene ko mat dijiye."
+ },
+ "sos_cardiac": {
+  "en": "I've alerted the heart team to get ready. Sit or lie half upright, stay still, and don't walk around.",
+  "hi": "मैंने दिल की टीम को तैयार रहने को कह दिया है। आधा लेटकर या बैठकर आराम कीजिए, और चलिए-फिरिए मत।",
+  "hg": "Maine heart team ko tayyar rehne ko keh diya hai. Aadha letkar ya baithkar aaram kijiye, aur chaliye-phiriye mat."
+ },
+ "sos_stroke": {
+  "en": "I've alerted the stroke team to keep the CT scan ready. Note the time this started, and give nothing to eat or drink.",
+  "hi": "मैंने स्ट्रोक टीम को सीटी स्कैन तैयार रखने को कह दिया है। यह कब शुरू हुआ, वह समय याद रखिए, और कुछ भी खाने-पीने को मत दीजिए।",
+  "hg": "Maine stroke team ko CT scan tayyar rakhne ko keh diya hai. Yeh kab shuru hua, woh samay yaad rakhiye, aur kuch bhi khaane-peene ko mat dijiye."
+ },
+ "sos_resus": {
+  "en": "I've alerted the emergency team to be ready with oxygen. Call 108 now and do what they tell you. Stay right beside them.",
+  "hi": "मैंने इमरजेंसी टीम को ऑक्सीजन के साथ तैयार रहने को कह दिया है। अभी 108 पर कॉल कीजिए और जो वे कहें, वही कीजिए। उनके पास ही रहिए।",
+  "hg": "Maine emergency team ko oxygen ke saath tayyar rehne ko keh diya hai. Abhi 108 par call kijiye aur jo woh kahein, wahi kijiye. Unke paas hi rahiye."
+ },
+ "sos_labour": {
+  "en": "I've alerted the delivery team to get the labour room ready. Help her lie on her left side, and stay with her.",
+  "hi": "मैंने डिलीवरी टीम को लेबर रूम तैयार रखने को कह दिया है। उन्हें बाईं करवट लिटाइए और उनके साथ रहिए।",
+  "hg": "Maine delivery team ko labour room tayyar rakhne ko keh diya hai. Unhe baayin karvat litaiye aur unke saath rahiye."
+ },
+ "sos_selfharm": {
+  "en": "I'm really glad you told me. I've asked the hospital team to help you. Please have someone stay with you. You can also call 14416, at any time.",
+  "hi": "आपने मुझे बताया, यह बहुत अच्छा किया। मैंने अस्पताल की टीम से आपकी मदद करने को कहा है। किसी को अपने पास बिठाइए, अकेले मत रहिए। आप कभी भी 14416 पर कॉल कर सकते हैं।",
+  "hg": "Aapne mujhe bataya, yeh bahut achha kiya. Maine hospital ki team se aapki madad karne ko kaha hai. Kisi ko apne paas bithaiye, akele mat rahiye. Aap kabhi bhi 14416 par call kar sakte hain."
+ },
+ "sos_team": {
+  "en": "I've sent that to the emergency team, so they can get ready. Stay with the patient, and call 108 if it gets worse.",
+  "hi": "मैंने यह इमरजेंसी टीम को भेज दिया है, ताकि वे तैयार रहें। मरीज़ के साथ रहिए, और हालत बिगड़े तो 108 पर कॉल कीजिए।",
+  "hg": "Maine yeh emergency team ko bhej diya hai, taaki woh tayyar rahein. Mareez ke saath rahiye, aur haalat bigde to 108 par call kijiye."
+ },
+ "sos_added": {
+  "en": "I've added that to the hospital's alert. I'm still with you.",
+  "hi": "मैंने यह भी अस्पताल के अलर्ट में जोड़ दिया है। मैं आपके साथ हूँ।",
+  "hg": "Maine yeh bhi hospital ke alert mein jod diya hai. Main aapke saath hoon."
+ },
+ "ask_who": {
+  "en": "Sure. Who is the appointment for? Yourself, or someone in your family?",
+  "hi": "ज़रूर। अपॉइंटमेंट किसके लिए है? आपके लिए, या परिवार में किसी और के लिए?",
+  "hg": "Zaroor. Appointment kiske liye hai? Aapke liye, ya parivaar mein kisi aur ke liye?"
+ },
+ "ask_name": {
+  "en": "Alright. What is their name?",
+  "hi": "ठीक है। उनका नाम क्या है?",
+  "hg": "Theek hai. Unka naam kya hai?"
+ },
+ "ask_doctor": {
+  "en": "Which doctor would you like to see? You can say a name or a department. The choices are on your screen.",
+  "hi": "आप किस डॉक्टर को दिखाना चाहेंगे? नाम या विभाग बताइए। विकल्प स्क्रीन पर हैं।",
+  "hg": "Aap kis doctor ko dikhana chahenge? Naam ya department bataiye. Options screen par hain."
+ },
+ "unknown_doctor": {
+  "en": "I couldn't find that doctor here. Please pick one from the list on your screen.",
+  "hi": "मुझे यहाँ वह डॉक्टर नहीं मिले। स्क्रीन की सूची में से किसी एक को चुनिए।",
+  "hg": "Mujhe yahan woh doctor nahi mile. Screen ki list mein se kisi ek ko chuniye."
+ },
+ "doc_general": {
+  "en": "Doctor Meera Iyer, in General Medicine.",
+  "hi": "जनरल मेडिसिन विभाग के डॉक्टर मीरा अय्यर।",
+  "hg": "General Medicine ke Dr. Meera Iyer."
+ },
+ "doc_cardio": {
+  "en": "Doctor Rohan Mehta, in Cardiology.",
+  "hi": "हृदय रोग विभाग के डॉक्टर रोहन मेहता।",
+  "hg": "Cardiology ke Dr. Rohan Mehta."
+ },
+ "doc_ortho": {
+  "en": "Doctor Arjun Rao, in Orthopaedics.",
+  "hi": "हड्डी रोग विभाग के डॉक्टर अर्जुन राव।",
+  "hg": "Orthopaedics ke Dr. Arjun Rao."
+ },
+ "doc_paeds": {
+  "en": "Doctor Neha Kapoor, in Paediatrics.",
+  "hi": "बाल रोग विभाग के डॉक्टर नेहा कपूर।",
+  "hg": "Paediatrics ke Dr. Neha Kapoor."
+ },
+ "doc_gyn": {
+  "en": "Doctor Farah Khan, in Gynaecology.",
+  "hi": "स्त्री रोग विभाग के डॉक्टर फ़राह ख़ान।",
+  "hg": "Gynaecology ke Dr. Farah Khan."
+ },
+ "doc_neuro": {
+  "en": "Doctor Sanjay Menon, in Neurology.",
+  "hi": "न्यूरोलॉजी विभाग के डॉक्टर संजय मेनन।",
+  "hg": "Neurology ke Dr. Sanjay Menon."
+ },
+ "doc_derma": {
+  "en": "Doctor Priya Nair, in Dermatology.",
+  "hi": "त्वचा रोग विभाग के डॉक्टर प्रिया नायर।",
+  "hg": "Dermatology ke Dr. Priya Nair."
+ },
+ "doc_ent": {
+  "en": "Doctor Vikram Singh, in E N T.",
+  "hi": "कान, नाक और गला विभाग के डॉक्टर विक्रम सिंह।",
+  "hg": "ENT ke Dr. Vikram Singh."
+ },
+ "doc_eye": {
+  "en": "Doctor Anita Joseph, in Ophthalmology.",
+  "hi": "आँखों के विभाग के डॉक्टर अनीता जोसेफ़।",
+  "hg": "Ophthalmology ke Dr. Anita Joseph."
+ },
+ "slot_today": {
+  "en": "I have today at 4:30 in the afternoon. Shall I book it?",
+  "hi": "आज शाम साढ़े चार बजे का समय खाली है। क्या मैं बुक कर दूँ?",
+  "hg": "Aaj shaam saadhe chaar baje ka samay khaali hai. Kya main book kar doon?"
+ },
+ "slot_tom10": {
+  "en": "I have tomorrow at 10 in the morning. Shall I book it?",
+  "hi": "कल सुबह दस बजे का समय खाली है। क्या मैं बुक कर दूँ?",
+  "hg": "Kal subah das baje ka samay khaali hai. Kya main book kar doon?"
+ },
+ "slot_tom11": {
+  "en": "I have tomorrow at 11 in the morning. Shall I book it?",
+  "hi": "कल सुबह ग्यारह बजे का समय खाली है। क्या मैं बुक कर दूँ?",
+  "hg": "Kal subah gyarah baje ka samay khaali hai. Kya main book kar doon?"
+ }
+}
